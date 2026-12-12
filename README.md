@@ -66,4 +66,4 @@ jupyter notebook final_report_questions.ipynb            # Kernel -> Restart & R
 ```
 
 `Iteration3.ipynb` uses seed 42 and writes `figures/iteration3_loglog_error.png`.
-`final_report_questions.ipynb` uses seed 0.
+`final_report_questions.ipynb` uses seed 42.
